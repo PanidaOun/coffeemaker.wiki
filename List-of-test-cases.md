@@ -19,5 +19,5 @@
 | 17    | testCheckInventoryMilkWhenUse() |Test check inventory of milk when use the ingredient.|
 | 18    | testCheckInventorySugarWhenUse() |Test check inventory of sugar when use the ingredient.|
 | 19    | testCheckInventoryChocWhenUse() |Test check inventory of chocolate when use the ingredient.|
-| 20    | testPurchaseBeveragePriceMoreThanAmt() |Test change when price of coffee more than amount.|
+| 20    | testPurchaseBeveragePriceMoreThanAmt() |Test change when price of coffee more than amount and the ingredient will not decrease.|
 | 21    | testPurchaseBeveragePriceEqualAmt() |Test change when price of coffee equal to amount.|

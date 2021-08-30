@@ -1,5 +1,5 @@
 | ID | Name of Test Case | Description | Requirement ID | 
-| :---:         |     :---:      | :---: | :---: |
+| :---:         |     :---     | :---| :---: |
 | 1  | testAddInventory()    |Test adding inventory    |5  |
 | 2     | testMakeCoffee() | Test make coffee function that we get the correct change back.|  7|
 | 3   | testAddRecipe()| Test adding a recipe.|  2|

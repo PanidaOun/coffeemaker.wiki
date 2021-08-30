@@ -1,7 +1,7 @@
 | Requirement ID | Requirement Description | Testcase ID | Status| 
 | :---         |     :---     |          :---: | :--- | 
 | 1   | Waiting State     |   || 
-| 2   | Add recipe     |1,2,3,4   |1:pass, 2:fail, 3:pass, 4:pass | 
+| 2   | Add recipe     |1,2,3,4   |1 : pass, 2:fail, 3:pass, 4:pass | 
 | 3     | Delete recipe       | 5,6,7     |5:pass, 6:fail, 7:fail| 
 | 4   |Edit recipe    | 8   |8:fail| 
 | 5   | Add inventory    | 9,10    |9:fail, 10:pass| 

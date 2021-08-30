@@ -1,3 +1,4 @@
+| :---:         |     :---:     | :---:| :---: |
 | ID | Name of Test Case | Description | Requirement ID | 
 | :---:         |     :---     | :---| :---: |
 | 1   | testAddRecipe()| Test adding a recipe.|  2|

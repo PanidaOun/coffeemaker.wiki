@@ -2,3 +2,5 @@
 [[List of test cases]]
 
 [[Requirements Traceability Matrix]]
+
+[[Jacoco report]]

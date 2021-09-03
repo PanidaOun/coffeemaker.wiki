@@ -31,5 +31,10 @@
 | 29    | testPurchaseBeveragePriceEqualAmt() |Tests change when the price of coffee equals the amount.|  7|
 | 30    | testPurchaseBeverageWithNullRecipe() |Test change when recipe is null.|  7|
 | 31    | testPurchaseBeverageWithIngredientNotEnough() |Test change when ingredient not enough.|  7|
+| 32    | testSetSugar() |Test inventory when set sugar.| | 
+| 33    | testSetMilk() |Test inventory when set milk.|  |
+| 34    | testSetCoffee() |Test inventory when set coffee.|  |
+| 35    | testSetChocolate() |Test inventory when set chocolate.|  |
+
 
 

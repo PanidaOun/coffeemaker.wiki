@@ -18,7 +18,6 @@
 | 16    | testAddInventorySugarWithString() |Test inventory when sugar is added by negative number.|  5|
 | 17    | testAddInventoryChocWithNegativeNum() |Test inventory when chocolate is added by negative number.|  5|
 | 18    | testAddInventoryChocWithString() |Test inventory when chocolate is added by negative number.|  5|
-
 | 19    | testCheckInventoryCoffeeWhenAdd() |Test check inventory of coffee when adding inventory.| 6 |
 | 20    | testCheckInventoryMilkWhenAdd() |Test check inventory of milk when adding inventory.| 6 |
 | 21    | testCheckInventorySugarWhenAdd() |Test check inventory of sugar when adding inventory.|6 |

@@ -21,4 +21,13 @@
 | 19     | testMakeCoffee() | Test make coffee function so that we get the correct change back.|  7|
 | 20    | testPurchaseBeveragePriceMoreThanAmt() |Tests change when the price of coffee is more than the amount and the ingredient will not decrease.| 7 |
 | 21    | testPurchaseBeveragePriceEqualAmt() |Tests change when the price of coffee equals the amount.|  7|
+| 22    | testPurchaseBeverageWithNullRecipe() |Test change when recipe is null.|  7|
+| 23    | testPurchaseBeverageWithIngredientNotEnough() |Test change when ingredient not enough.|  7|
+
+| 24    | testAddInventoryCoffeeWithNegativeNum() |Test inventory when coffee is added by negative number.|  5|
+| 25    | testAddInventoryCoffeeWithString() |Test inventory when coffee is added by string.|  5|
+| 26    | testAddInventoryMilkWithNegativeNum() |Test inventory when milk is added by negative number.|  5|
+| 26    | testAddInventoryMilkWithNegativeNum() |Test inventory when milk is added by negative number.|  5|
+| 26    | testAddInventoryMilkWithNegativeNum() |Test inventory when milk is added by negative number.|  5|
+
 

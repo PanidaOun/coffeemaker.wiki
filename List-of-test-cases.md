@@ -23,18 +23,22 @@
 | 21    | testPurchaseBeveragePriceEqualAmt() |Tests change when the price of coffee equals the amount.|  7|
 | 22    | testPurchaseBeverageWithNullRecipe() |Test change when recipe is null.|  7|
 | 23    | testPurchaseBeverageWithIngredientNotEnough() |Test change when ingredient not enough.|  7|
-| 24    | testSetSugar() |Test inventory when set sugar.| | 
-| 25    | testSetMilk() |Test inventory when set milk.|  |
-| 26    | testSetCoffee() |Test inventory when set coffee.|  |
-| 27    | testSetChocolate() |Test inventory when set chocolate.|  |
-| 28    | testAddInventoryCoffeeWithNegativeNum() |Test inventory when coffee is added by negative number.|  |
-| 29    | testAddInventoryCoffeeWithString() |Test inventory when coffee is added by string.|  |
-| 30    | testAddInventoryMilkWithNegativeNum() |Test inventory when milk is added by negative number.|  |
-| 31    | testAddInventoryMilkWithString() |Test inventory when milk is added by negative number.|  |
-| 32    | testAddInventorySugarWithNegativeNum() |Test inventory when sugar is added by negative number.|  |
-| 33    | testAddInventorySugarWithString() |Test inventory when sugar is added by negative number.|  |
-| 34    | testAddInventoryChocWithNegativeNum() |Test inventory when chocolate is added by negative number.|  |
-| 35    | testAddInventoryChocWithString() |Test inventory when chocolate is added by negative number.|  |
+| 24    | testMockPurchaseBeveragePriceMoreThanAmt() |Tests change when the price of coffee is more than the amount and the ingredient will not decrease by using mock of recipe and mock coffee..| 7
+| 25    | testMockPurchaseBeveragePriceEqualAmt() |Tests change when the price of coffee equals the amount by using mock of recipe and mock coffee.|  7|
+| 26    | testMockPurchaseBeverageWithNullRecipe() |Test change when recipe is null by using mock of recipe and mock coffee.|  7|
+| 27    | testMockPurchaseBeverageWithIngredientNotEnough() |Test change when ingredient not enough by using mock of recipe and mock coffee.|  7|
+| 28    | testSetSugar() |Test inventory when set sugar.| | 
+| 29    | testSetMilk() |Test inventory when set milk.|  |
+| 30    | testSetCoffee() |Test inventory when set coffee.|  |
+| 31    | testSetChocolate() |Test inventory when set chocolate.|  |
+| 32    | testAddInventoryCoffeeWithNegativeNum() |Test inventory when coffee is added by negative number.|  |
+| 33    | testAddInventoryCoffeeWithString() |Test inventory when coffee is added by string.|  |
+| 34    | testAddInventoryMilkWithNegativeNum() |Test inventory when milk is added by negative number.|  |
+| 35    | testAddInventoryMilkWithString() |Test inventory when milk is added by negative number.|  |
+| 36    | testAddInventorySugarWithNegativeNum() |Test inventory when sugar is added by negative number.|  |
+| 37    | testAddInventorySugarWithString() |Test inventory when sugar is added by negative number.|  |
+| 38    | testAddInventoryChocWithNegativeNum() |Test inventory when chocolate is added by negative number.|  |
+| 39    | testAddInventoryChocWithString() |Test inventory when chocolate is added by negative number.|  |
 
 
 
